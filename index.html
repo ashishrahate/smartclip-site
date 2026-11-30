@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SmartClip: many recordings, one considered story</title>
+  <meta name="description" content="SmartClip turns a day of glasses or phone footage into two ready-to-post reels. Early prototype: watch the demo and tell us what you think.">
+  <meta property="og:title" content="SmartClip: many recordings, one considered story">
+  <meta property="og:description" content="An early prototype that turns a day of camera-glasses or phone footage into two ready-to-post reels.">
+  <meta property="og:image" content="assets/poster-energetic.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23b8edb3'/%3E%3Cpath d='M9 8h4v16H9zM15 12h4v12h-4zM21 6h4v18h-4z' fill='%23102818'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#">SmartClip<span>EARLY PROTOTYPE</span></a>
+    <nav aria-label="Sections"><a href="#demo">Demo</a><a href="#catalogue">Moment catalogue</a><a href="#how">How it works</a><a class="button primary small" href="#join">Join the waitlist</a></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">Made for camera glasses · works with any phone</p>
+      <h1>Many recordings.<br>One considered story.</h1>
+      <p class="lede">You film the day as it happens. SmartClip looks through all of it, finds the moments worth keeping, including the quiet ones, and edits two different reels ready to post.</p>
+      <div class="actions"><a class="button primary" href="#demo">Watch the demo</a><a class="button" href="#join">Join the waitlist</a></div>
+      <p class="fine">Early prototype. Nobody has access yet. We'll build what people ask for.</p>
+    </section>
+
+    <section id="demo" class="block">
+      <div class="heading"><span>01</span><h2>Same footage, two interpretations</h2></div>
+      <p class="intro">Three short clips from one autumn walk went in. SmartClip produced two edits. Each one chose its own moments, its own order and its own length. Nobody set a target duration.</p>
+      <div class="reels" id="reels"></div>
+      <p class="label"><strong>About this demo:</strong> real, unstaged footage. Gemini catalogued the moments, and one reveal range was corrected by hand from sampled frames. Cuts were nudged toward estimated music accents, which is not yet true beat matching. The original sound was replaced with music.</p>
+    </section>
+
+    <section id="catalogue" class="block">
+      <div class="heading"><span>02</span><h2>The moment catalogue</h2></div>
+      <p class="intro">Before editing anything, SmartClip writes down what it noticed in the raw footage: what happens, where, and what role it could play in a story. Both edits pick from this one list. Select a moment to see where each reel used it.</p>
+      <div class="moments" id="moments"></div>
+      <p class="label">Scores are the model's own rough estimates (0–1), not a quality benchmark. Times are approximate.</p>
+    </section>
+
+    <section id="how" class="block">
+      <div class="heading"><span>03</span><h2>How it works</h2></div>
+      <ol class="steps">
+        <li><b>Capture</b><p>Record the day hands-free on camera glasses, or on your phone like you already do. Photos count too.</p></li>
+        <li><b>Drop it all in</b><p>Upload the whole day: any number of clips and photos. You don't need to pick the good bits first.</p></li>
+        <li><b>SmartClip finds the moments</b><p>It catalogues reveals, actions and calm scenery. Something doesn't have to be moving to matter.</p></li>
+        <li><b>Pick your version</b><p>You get an energetic cut and an atmospheric cut, set to music. Keep one, tweak it, or skip it.</p></li>
+      </ol>
+    </section>
+
+    <section class="block">
+      <div class="heading"><span>04</span><h2>Why this matters</h2></div>
+      <div class="why">
+        <article><h3>Footage that never gets posted</h3><p>We think most of what people film on a trip or a day out stays in the camera roll, because turning it into a reel takes time and effort. The survey below is how we're checking whether that's true.</p></article>
+        <article><h3>Glasses capture more, not less</h3><p>Hands-free glasses make it easy to record a lot, which leaves even more to sort through afterwards. Editing should keep up with capture.</p></article>
+        <article><h3>Your day, told your way</h3><p>Two different edits from the same footage let you choose the mood, without starting from a template or a blank timeline.</p></article>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="heading"><span>05</span><h2>What works now, and what's next</h2></div>
+      <div class="roadmap">
+        <div><h3>In the prototype today</h3><ul>
+          <li>Many clips and photos in, two separate reels out</li>
+          <li>AI moment catalogue you can review and exclude from</li>
+          <li>Length decided by the content, with no padding</li>
+          <li>Music mixing, with original sound kept or muted</li>
+        </ul></div>
+        <div><h3>On the list, built if you want it</h3><ul>
+          <li>Proper beat-synced cuts</li>
+          <li>Automatic reframing to keep the subject in shot</li>
+          <li>Straight from glasses to a draft reel, with no manual upload</li>
+          <li>One-tap posting to Instagram Stories and Reels</li>
+        </ul></div>
+      </div>
+      <p class="label">The second list is a plan, not a promise. Your answers below decide what gets built first.</p>
+    </section>
+
+    <section id="join" class="block join">
+      <div class="heading"><span>06</span><h2>Tell us what you think, and join the waitlist</h2></div>
+      <p class="intro">About 3 minutes. We want to know how you actually post today, so there are no right answers. Leaving your email is optional and puts you on the waitlist for early access.</p>
+      <div id="form-slot" class="form-slot"></div>
+      <p class="fine">We use your answers only to decide what SmartClip should become. Your email is used only to contact you about early access and is never sold. To be removed, reply to any message from us.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p><b>SmartClip</b> · early prototype · demo footage and moment data come from the founder's own recordings.</p>
+    <p>Not affiliated with or endorsed by Meta. Ray-Ban Meta and Oakley Meta are trademarks of their owners.</p>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="data.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
